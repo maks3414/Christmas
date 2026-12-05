@@ -1,0 +1,71 @@
+.home-shell {
+  position: relative;
+  width: 100%;
+  height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+/* Аватар всегда сверху справа */
+.home-shell .topbar {
+  position: fixed;
+  top: 0;
+  right: 0;
+  z-index: 15;
+}
+
+/* Центральная область: ровно по центру экрана при любом размере */
+.home-center-stage {
+  position: relative;
+  z-index: 10;
+  flex: 1 1 auto;
+  width: 100%;
+  min-height: 0;
+  display: grid;
+  place-items: center;
+  padding: clamp(68px, 10vh, 96px) clamp(14px, 4vw, 28px) clamp(20px, 4vh, 36px);
+}
+
+.home-menu-box {
+  position: relative;
+  width: 100%;
+  max-width: clamp(300px, 88vw, 440px);
+  margin: 0 auto;
+  background: var(--milk-bg);
+  border-radius: var(--radius-lg);
+  border: 2px solid var(--milk-border);
+  box-shadow: var(--shadow-window);
+  padding: clamp(22px, 3.2vw, 30px) clamp(16px, 3.5vw, 24px) clamp(20px, 3vw, 26px);
+  text-align: center;
+}
+
+.home-title {
+  font-size: clamp(1.35rem, 2.5vw, 1.7rem);
+  font-weight: 800;
+  color: var(--gingerbread);
+  margin-bottom: clamp(12px, 2vh, 18px);
+  text-align: center;
+}
+
+.home-actions {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: clamp(10px, 1.6vh, 13px);
+  width: 100%;
+}
+
+.chats-placeholder {
+  text-align: center;
+}
+
+.chats-placeholder h2 {
+  color: var(--gingerbread);
+  margin-bottom: 8px;
+}
+
+.chats-placeholder__desc {
+  color: var(--text-muted);
+  line-height: 1.45;
+}
